@@ -1,0 +1,50 @@
+Props is a read only properties that are shared between components. 
+A parent componenet can send data to a child component.
+
+In React props(short for properties) are a way of passing data from a parent component to a child component. They allow components to be dynamic and reuseable by providing them with data and behaviour defined in the parent
+
+Click Events is an interaction when a user clicks on a specific element, so we can respond to clicks by passing a callback on the onClick event handler
+
+With Click Events we are automatically provided with an event argument ans its an object that descibes the event that occured
+
+
+useState() is a react hook that allows the creation of a stateful variable and a setter function to update its value. e.g[name setName]
+the useState function returns an array with 2 elements (a variable and a setter function)
+
+
+onChange is an event handler used primarily with the form elements e.g <input> <textarea> <select> <radio> Triggers a function everytime the value of the input changes
+
+useEffect() is a react hook that tells React to do some code when this code re-renders
+This component mounts
+The state of the value
+
+1. useEffect(() => {}) //Runs after every re-render
+2. useEffect(() => {} []) //Runs only on mount
+3. useEffect(() => {} [value]) //Runs on mount + when value changes
+
+USES
+Fetching data from API
+Subscription (real time updates)
+Timer
+
+Real Life Analogy
+Imagine you are using Uber Eats
+
+You (The User) make a request for a burger from a restaurant
+The restaurant (server) receives the request, prepares your food (data) and sends it back
+You receive the burger (response) and enjoy it.
+
+Frontend(React) = the mobile app/website
+Backend (Server/Api) = restaurant's kitchen
+HTTP request = placing the order
+HTTP response = getting the burger
+
+An HTTP request is how your frontend talks to a server/backend its like saying:
+
+"Hey Server, can I get this information?" or "Please save this data for me"
+
+Types of HTTP requests:
+
+`GET` - fetch data (e.g show mw all burgers)
+`POST` - Send data (e.g add a new burger order)
+`PUT/PATCH` - Updates data (e.g change)
